@@ -1,0 +1,450 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Site Visit | Woodwest Estates</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: #25382d;
+      background: #f6f5f0;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .topbar {
+      min-height: 84px;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+      background: #fff;
+      box-shadow: 0 2px 15px #00000008;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 25px;
+      font-weight: 700;
+      color: #244734;
+      white-space: nowrap;
+    }
+
+    .logo span {
+      display: block;
+      font: 10px 'DM Sans', sans-serif;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      font-size: 13px;
+    }
+
+    nav a:hover {
+      color: #ac8954;
+    }
+
+    nav .nav-btn {
+      background: #244734;
+      color: white;
+      padding: 13px 19px;
+    }
+
+    .hero {
+      min-height: 320px;
+      padding: 75px 8%;
+      display: flex;
+      align-items: center;
+      color: white;
+      background:
+        linear-gradient(90deg, rgba(15,35,24,.90), rgba(15,35,24,.35)),
+        url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85')
+        center/cover no-repeat;
+    }
+
+    .hero-content {
+      max-width: 650px;
+    }
+
+    .eyebrow {
+      color: #dfc49a;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 11px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font: 500 clamp(38px, 5vw, 60px)/1.15 'Playfair Display', serif;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      color: #e8eae6;
+      font-size: 15px;
+      line-height: 1.8;
+      max-width: 530px;
+    }
+
+    .booking-area {
+      padding: 65px 7% 85px;
+    }
+
+    .booking-layout {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      background: white;
+      box-shadow: 0 15px 55px rgba(30, 50, 35, .09);
+    }
+
+    .booking-info {
+      padding: 45px 36px;
+      color: white;
+      background: #244734;
+    }
+
+    .booking-info .label {
+      color: #d9bd8d;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 11px;
+    }
+
+    .booking-info h2 {
+      font: 500 34px/1.25 'Playfair Display', serif;
+      margin: 18px 0;
+    }
+
+    .booking-info > p {
+      color: #d8e0d9;
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .info-item {
+      border-top: 1px solid #ffffff30;
+      padding-top: 20px;
+      margin-top: 27px;
+    }
+
+    .info-item strong {
+      display: block;
+      color: #e1c69a;
+      font-size: 13px;
+      margin-bottom: 7px;
+    }
+
+    .info-item span {
+      font-size: 13px;
+      line-height: 1.8;
+      color: #edf0ec;
+    }
+
+    .form-panel {
+      padding: 45px 42px;
+    }
+
+    .form-panel h2 {
+      font: 500 32px 'Playfair Display', serif;
+      color: #244734;
+      margin-bottom: 10px;
+    }
+
+    .form-intro {
+      color: #777d76;
+      font-size: 13px;
+      line-height: 1.8;
+      margin-bottom: 28px;
+    }
+
+    .visit-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 19px;
+    }
+
+    .field {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      font-size: 12px;
+      font-weight: 700;
+      color: #344b3b;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      min-width: 0;
+      padding: 14px;
+      border: 1px solid #dce1d9;
+      background: #fbfcfa;
+      color: #29372e;
+      border-radius: 2px;
+      font: 13px 'DM Sans', sans-serif;
+      outline: none;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: #63816b;
+      box-shadow: 0 0 0 3px #24473412;
+    }
+
+    .field textarea {
+      min-height: 105px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      grid-column: 1 / -1;
+      padding: 17px;
+      background: #244734;
+      color: white;
+      border: none;
+      font: 600 13px 'DM Sans', sans-serif;
+      cursor: pointer;
+      transition: background .2s;
+    }
+
+    .submit-btn:hover {
+      background: #365b43;
+    }
+
+    .privacy-note {
+      grid-column: 1 / -1;
+      color: #858980;
+      font-size: 11px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    footer {
+      background: #fff;
+      padding: 28px 7%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+      color: #777d76;
+      font-size: 12px;
+    }
+
+    @media (max-width: 850px) {
+      .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        justify-content: flex-start;
+        gap: 15px;
+      }
+
+      .booking-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .booking-info,
+      .form-panel {
+        padding: 32px 25px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .hero {
+        min-height: 280px;
+        padding: 55px 7%;
+      }
+
+      .booking-area {
+        padding: 35px 15px 50px;
+      }
+
+      .visit-form {
+        grid-template-columns: 1fr;
+      }
+
+      .field.full,
+      .submit-btn,
+      .privacy-note {
+        grid-column: 1;
+      }
+
+      nav {
+        gap: 13px;
+        font-size: 12px;
+      }
+
+      .form-panel h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="topbar">
+  <a href="/" class="logo">
+    Woodwest
+    <span>Estates</span>
+  </a>
+
+  <nav>
+    <a href="/">Home</a>
+    <a href="/about-us">About Us</a>
+    <a href="/projects">Properties</a>
+    <a href="/news">News &amp; Media</a>
+    <a href="/site-visit">Site Visit</a>
+    <a href="/contact">Contact</a>
+    <a href="/enquiries" class="nav-btn">Enquire Now</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Your future begins here</div>
+    <h1>Experience your future home.</h1>
+    <p>
+      Walk through our thoughtfully designed spaces, explore the details,
+      and discover a home that feels right for you.
+    </p>
+  </div>
+</section>
+
+<main class="booking-area">
+  <div class="booking-layout">
+
+    <aside class="booking-info">
+      <div class="label">A personal experience</div>
+      <h2>See it. Feel it. Make it yours.</h2>
+      <p>
+        A property visit helps you experience the space, explore its
+        features, and get answers to your questions from our team.
+      </p>
+
+      <div class="info-item">
+        <strong>01 — Choose your property</strong>
+        <span>Select the development you would like to explore.</span>
+      </div>
+
+      <div class="info-item">
+        <strong>02 — Tell us your preferences</strong>
+        <span>Share your contact details and preferred visit timing.</span>
+      </div>
+
+      <div class="info-item">
+        <strong>03 — We will contact you</strong>
+        <span>Our team can follow up to discuss your visit request.</span>
+      </div>
+    </aside>
+
+    <div class="form-panel">
+      <h2>Plan Your Visit</h2>
+      <p class="form-intro">
+        Fill in your details below to request a property visit.
+        Fields marked as required must be completed.
+      </p>
+
+      <form class="visit-form" action="/enquiries" method="POST">
+
+        <div class="field full">
+          <label for="customer_name">Full Name *</label>
+          <input id="customer_name" type="text"
+                 name="customer_name"
+                 placeholder="Enter your full name" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone Number *</label>
+          <input id="phone" type="tel"
+                 name="phone"
+                 placeholder="Enter phone number" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input id="email" type="email"
+                 name="email"
+                 placeholder="Enter email address">
+        </div>
+
+        <div class="field full">
+          <label for="project_id">Property of Interest *</label>
+          <select id="project_id" name="project_id" required>
+            <option value="">Select a property</option>
+            <% if (projects && projects.length) { %>
+              <% projects.forEach(project => { %>
+                <option value="<%= project.id %>">
+                  <%= project.name %> — <%= project.location %>
+                </option>
+              <% }) %>
+            <% } %>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label for="message">Preferred Visit Date, Time &amp; Message</label>
+          <textarea id="message" name="message"
+            placeholder="Tell us your preferred date and time, or ask us a question."></textarea>
+        </div>
+
+        <button class="submit-btn" type="submit">
+          Request My Site Visit &rarr;
+        </button>
+
+        <p class="privacy-note">
+          Submitting this form sends your request to Woodwest Estates.
+          Your visit is not confirmed until our team contacts you.
+        </p>
+
+      </form>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <a href="/" class="logo">Woodwest Estates</a>
+  <span>Thoughtfully crafted living.</span>
+  <span>&copy; <%= new Date().getFullYear() %> Woodwest Estates. All rights reserved.</span>
+</footer>
+
+</body>
+</html>

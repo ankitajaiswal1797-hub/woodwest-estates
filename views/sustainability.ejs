@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sustainability | Woodwest Estates</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #243b2d; background: #f8f7f2; }
+    header { padding: 22px 7%; display: flex; justify-content: space-between; align-items: center; background: white; flex-wrap: wrap; gap: 16px; }
+    .logo { color: #244734; font-size: 23px; font-weight: bold; text-decoration: none; }
+    .logo span { color: #b49562; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: #244734; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: #b49562; }
+    .hero { padding: 85px 8%; background: #244734; color: white; text-align: center; }
+    .hero p { color: #d9c49b; text-transform: uppercase; letter-spacing: 3px; }
+    .hero h1 { font-size: clamp(36px, 5vw, 56px); margin: 18px 0; }
+    .hero .intro { max-width: 700px; margin: auto; line-height: 1.8; color: #e8eee8; }
+    section { padding: 60px 8%; }
+    .heading { text-align: center; margin-bottom: 35px; }
+    .heading h2 { font-size: 32px; }
+    .heading p { color: #68756b; line-height: 1.7; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; }
+    .card { background: white; padding: 30px; border-bottom: 3px solid #b49562; box-shadow: 0 5px 20px #243b2d0d; }
+    .icon { font-size: 35px; }
+    .card h3 { margin-top: 18px; }
+    .card p, .statement p { color: #68756b; line-height: 1.8; }
+    .statement { max-width: 850px; margin: auto; text-align: center; }
+    footer { padding: 25px; text-align: center; background: #193526; color: white; }
+    footer a { color: #e2c58c; text-decoration: none; }
+    @media (max-width: 600px) { header { padding: 20px 5%; } nav { gap: 12px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/" class="logo">Woodwest <span>Estates</span></a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about-us">About Us</a>
+      <a href="/leadership">Leadership</a>
+      <a href="/sustainability">Sustainability</a>
+      <a href="/projects">Properties</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <p>Our Commitment</p>
+    <h1>Building for a<br>Greener Tomorrow.</h1>
+    <div class="intro">
+      We believe that thoughtful development should consider not only
+      the spaces we create today, but also the environment and
+      communities of tomorrow.
+    </div>
+  </div>
+
+  <section>
+    <div class="heading">
+      <h2>Our Sustainability Priorities</h2>
+      <p>Exploring responsible approaches to property development and everyday living.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🌿</div>
+        <h3>Green Spaces</h3>
+        <p>We recognise the value of greenery and outdoor spaces in creating more pleasant and welcoming environments.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💧</div>
+        <h3>Water Conservation</h3>
+        <p>Water-conscious planning and efficient usage can help reduce waste and support responsible resource management.</p>
+      </div>
+      <div class="card">
+        <div class="icon">☀️</div>
+        <h3>Energy Awareness</h3>
+        <p>Energy-efficient design choices can help improve building performance and encourage more mindful consumption.</p>
+      </div>
+      <div class="card">
+        <div class="icon">♻️</div>
+        <h3>Waste Reduction</h3>
+        <p>Responsible waste handling, recycling and careful material use can contribute to cleaner surroundings.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🏡</div>
+        <h3>Community Wellbeing</h3>
+        <p>We value safe, accessible and thoughtfully planned spaces that support residents and neighbourhoods.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌍</div>
+        <h3>Long-Term Thinking</h3>
+        <p>We aim to consider the lasting impact of development decisions and continuously explore better practices.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#eeeee5">
+    <div class="statement">
+      <h2>Progress Through Responsibility</h2>
+      <p>Sustainability is an ongoing journey. Woodwest Estates aims to explore practical ways to support responsible development as projects and priorities evolve. Specific environmental features and certifications should be confirmed for each project.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; <%= new Date().getFullYear() %> Woodwest Estates.
+    <a href="/contact">Contact Us</a>
+  </footer>
+</body>
+</html>

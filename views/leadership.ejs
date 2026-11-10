@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leadership | Woodwest Estates</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #243b2d; background: #f8f7f2; }
+    header { padding: 22px 7%; display: flex; justify-content: space-between; align-items: center; background: white; flex-wrap: wrap; gap: 16px; }
+    .logo { color: #244734; font-size: 23px; font-weight: bold; text-decoration: none; }
+    .logo span { color: #b49562; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: #244734; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: #b49562; }
+    .hero { padding: 85px 8%; background: #244734; color: white; text-align: center; }
+    .hero p { color: #d9c49b; text-transform: uppercase; letter-spacing: 3px; }
+    .hero h1 { font-size: clamp(36px, 5vw, 56px); margin: 18px 0; }
+    .hero .intro { max-width: 700px; margin: auto; line-height: 1.8; color: #e8eee8; }
+    section { padding: 60px 8%; }
+    .heading { text-align: center; margin-bottom: 35px; }
+    .heading h2 { font-size: 32px; margin-bottom: 12px; }
+    .heading p { color: #68756b; line-height: 1.7; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; }
+    .card { background: white; padding: 30px; border-bottom: 3px solid #b49562; box-shadow: 0 5px 20px #243b2d0d; }
+    .number { color: #b49562; font-size: 30px; font-weight: bold; }
+    .card h3 { margin-top: 15px; }
+    .card p, .statement p { color: #68756b; line-height: 1.8; }
+    .statement { max-width: 850px; margin: auto; text-align: center; }
+    footer { padding: 25px; text-align: center; background: #193526; color: white; }
+    footer a { color: #e2c58c; text-decoration: none; }
+    @media (max-width: 600px) { header { padding: 20px 5%; } nav { gap: 12px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/" class="logo">Woodwest <span>Estates</span></a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about-us">About Us</a>
+      <a href="/leadership">Leadership</a>
+      <a href="/sustainability">Sustainability</a>
+      <a href="/projects">Properties</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <p>Our Leadership</p>
+    <h1>Building with Vision.<br>Leading with Purpose.</h1>
+    <div class="intro">
+      Strong leadership means creating meaningful places to live,
+      maintaining high standards and building lasting relationships
+      with our customers and communities.
+    </div>
+  </div>
+
+  <section>
+    <div class="heading">
+      <h2>Our Leadership Principles</h2>
+      <p>The values that guide our decisions, developments and relationships.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="number">01</div>
+        <h3>Vision & Innovation</h3>
+        <p>We aim to create thoughtfully designed spaces that respond to changing lifestyles and future needs.</p>
+      </div>
+      <div class="card">
+        <div class="number">02</div>
+        <h3>Integrity & Trust</h3>
+        <p>We believe in transparent communication, responsible decisions and keeping our commitments.</p>
+      </div>
+      <div class="card">
+        <div class="number">03</div>
+        <h3>Customer First</h3>
+        <p>We put customer needs, service quality and long-term relationships at the centre of our approach.</p>
+      </div>
+      <div class="card">
+        <div class="number">04</div>
+        <h3>Responsible Growth</h3>
+        <p>We strive to balance business growth with quality construction and consideration for the community.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#eeeee5">
+    <div class="statement">
+      <h2>Leadership That Looks Ahead</h2>
+      <p>At Woodwest Estates, our approach is guided by long-term thinking, collaboration and a commitment to improving the property experience. We aim to make every decision with care for our customers, our projects and the communities around them.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; <%= new Date().getFullYear() %> Woodwest Estates.
+    <a href="/contact">Contact Us</a>
+  </footer>
+</body>
+</html>

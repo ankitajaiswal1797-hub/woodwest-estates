@@ -1,0 +1,627 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Woodwest Estates</title>
+  <meta name="description" content="Connect with Woodwest Estates for property enquiries, project information and site visits.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --green: #173e32;
+      --dark-green: #102c24;
+      --gold: #c6a56b;
+      --cream: #f7f5ef;
+      --text: #333a35;
+      --muted: #747b75;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .topbar {
+      min-height: 82px;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 22px;
+      background: var(--white);
+      border-bottom: 1px solid #eae7df;
+    }
+
+    .logo {
+      color: var(--green);
+      font-family: Georgia, serif;
+      font-size: 27px;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 23px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #333b35;
+      font-size: 13px;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #a17c3e;
+    }
+
+    nav .nav-btn {
+      background: var(--green);
+      color: white;
+      padding: 12px 19px;
+      border-radius: 3px;
+    }
+
+    nav .nav-btn:hover {
+      background: var(--gold);
+      color: var(--dark-green);
+    }
+
+    .hero {
+      min-height: 390px;
+      padding: 85px 7%;
+      display: flex;
+      align-items: center;
+      color: white;
+      background:
+        linear-gradient(90deg, rgba(10, 35, 27, 0.91), rgba(10, 35, 27, 0.40)),
+        url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85")
+        center 55% / cover no-repeat;
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(40px, 5vw, 66px);
+      font-weight: normal;
+      line-height: 1.12;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 550px;
+      color: #e9eee9;
+      font-size: 16px;
+    }
+
+    .breadcrumb {
+      padding: 16px 7%;
+      background: var(--cream);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .breadcrumb a {
+      color: var(--green);
+      font-weight: bold;
+    }
+
+    .contact-section {
+      padding: 85px 7%;
+      background: #fff;
+    }
+
+    .section-heading {
+      max-width: 720px;
+      margin-bottom: 42px;
+    }
+
+    .section-heading .eyebrow {
+      color: #a17c3e;
+      margin-bottom: 10px;
+    }
+
+    .section-heading h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--green);
+      font-size: clamp(31px, 4vw, 45px);
+      line-height: 1.2;
+      font-weight: normal;
+      margin-bottom: 14px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      max-width: 620px;
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 35px;
+      align-items: stretch;
+    }
+
+    .info-panel {
+      background: var(--green);
+      color: white;
+      padding: 38px 32px;
+      border-radius: 5px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .info-panel::after {
+      content: "";
+      position: absolute;
+      width: 210px;
+      height: 210px;
+      border: 1px solid rgba(198, 165, 107, 0.28);
+      border-radius: 50%;
+      right: -100px;
+      bottom: -95px;
+      pointer-events: none;
+    }
+
+    .info-panel h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 28px;
+      font-weight: normal;
+      margin-bottom: 12px;
+    }
+
+    .info-intro {
+      color: #d7e1da;
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+
+    .info-item {
+      display: flex;
+      gap: 16px;
+      padding: 19px 0;
+      border-top: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .info-icon {
+      width: 43px;
+      height: 43px;
+      min-width: 43px;
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      border: 1px solid rgba(198,165,107,0.6);
+      border-radius: 50%;
+      font-size: 19px;
+    }
+
+    .info-item h4 {
+      color: var(--gold);
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .info-item p,
+    .info-item a {
+      color: #f1f3ef;
+      font-size: 14px;
+      overflow-wrap: anywhere;
+    }
+
+    .info-item a:hover {
+      color: var(--gold);
+    }
+
+    .form-panel {
+      padding: 38px;
+      background: #faf9f6;
+      border: 1px solid #eeece5;
+      border-radius: 5px;
+    }
+
+    .form-panel h3 {
+      color: var(--green);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 29px;
+      font-weight: normal;
+      margin-bottom: 8px;
+    }
+
+    .form-panel > p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 27px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 19px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      color: #37463c;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 14px 15px;
+      background: white;
+      border: 1px solid #deded6;
+      border-radius: 3px;
+      font: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(198,165,107,0.15);
+    }
+
+    .field textarea {
+      min-height: 135px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      display: inline-block;
+      border: none;
+      border-radius: 3px;
+      background: var(--green);
+      color: white;
+      padding: 15px 25px;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .submit-btn:hover {
+      background: #a17c3e;
+      transform: translateY(-2px);
+    }
+
+    .form-note {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .bottom-cta {
+      padding: 52px 7%;
+      background: var(--cream);
+      text-align: center;
+    }
+
+    .bottom-cta h2 {
+      color: var(--green);
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: normal;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .bottom-cta p {
+      color: var(--muted);
+      margin-bottom: 23px;
+    }
+
+    .cta-link {
+      display: inline-block;
+      background: var(--green);
+      color: white;
+      padding: 13px 23px;
+      border-radius: 3px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .cta-link:hover {
+      background: #a17c3e;
+    }
+
+    footer {
+      background: var(--dark-green);
+      color: #dbe2dc;
+      padding: 28px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+
+    footer .footer-logo {
+      color: white;
+      font-family: Georgia, serif;
+      font-size: 22px;
+    }
+
+    footer .footer-logo span {
+      color: var(--gold);
+    }
+
+    @media (max-width: 900px) {
+      .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav {
+        justify-content: flex-start;
+        gap: 15px;
+      }
+
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .topbar {
+        padding: 18px 5%;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+
+      .hero {
+        min-height: 340px;
+        padding: 65px 6%;
+      }
+
+      .contact-section {
+        padding: 55px 6%;
+      }
+
+      .info-panel,
+      .form-panel {
+        padding: 27px 22px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .field.full {
+        grid-column: auto;
+      }
+
+      .bottom-cta h2 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="topbar">
+    <a href="/" class="logo">Woodwest <span>Estates</span></a>
+
+    <nav>
+      <a href="/">Home</a>
+      <a href="/projects">Properties</a>
+      <a href="/about-us">About Us</a>
+      <a href="/news">News &amp; Media</a>
+      <a href="/site-visit">Site Visit</a>
+      <a href="/contact" class="active">Contact</a>
+      <a href="/contact" class="nav-btn">Enquire Now</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">We Are Here For You</span>
+      <h1>Let's Find Your<br>Place in the World.</h1>
+      <p>
+        Every great home begins with a conversation. Connect with Woodwest
+        Estates and let us help you take the next step towards your dream property.
+      </p>
+    </div>
+  </section>
+
+  <div class="breadcrumb">
+    <a href="/">Home</a> &nbsp; / &nbsp; Contact Us
+  </div>
+
+  <main>
+    <section class="contact-section">
+      <div class="section-heading">
+        <span class="eyebrow">Get In Touch</span>
+        <h2>We'd Love to Hear From You</h2>
+        <p>
+          Looking for your next home, exploring an investment, or simply
+          learning more about our developments? Send us a message and our
+          team will be happy to assist.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+
+        <aside class="info-panel">
+          <h3>Let's Start a Conversation</h3>
+          <p class="info-intro">
+            Reach out to us for property details, project enquiries and
+            assistance with your real-estate journey.
+          </p>
+
+          <div class="info-item">
+            <div class="info-icon">⌖</div>
+            <div>
+              <h4>Our Office</h4>
+              <p>Woodwest Estates<br>Contact our team for office details.</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">✉</div>
+            <div>
+              <h4>Email Enquiries</h4>
+              <p>Submit your details using the form and our team can follow up.</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">⌕</div>
+            <div>
+              <h4>Property Assistance</h4>
+              <p>Ask us about available properties, project information and site visits.</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">◷</div>
+            <div>
+              <h4>Personalised Support</h4>
+              <p>Tell us what you are looking for so we can better assist you.</p>
+            </div>
+          </div>
+        </aside>
+
+        <section class="form-panel">
+          <h3>Send Us an Enquiry</h3>
+          <% if (enquirySuccess) { %>
+  <div style="background:#e8f5e9;color:#1b5e20;padding:14px;margin:15px 0;border-radius:4px;">
+    Thank you! Your enquiry has been submitted successfully.
+  </div>
+<% } %>
+          <p>Fill in your details below and tell us how we can help.</p>
+
+          <form action="/enquiries" method="POST">
+            <div class="form-grid">
+
+              <div class="field">
+                <label for="customer_name">Full Name *</label>
+                <input
+                  type="text"
+                  id="customer_name"
+                  name="customer_name"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  required
+                >
+              </div>
+
+              <div class="field">
+                <label for="phone">Phone Number *</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="Enter your phone number"
+                  autocomplete="tel"
+                  required
+                >
+              </div>
+
+              <div class="field full">
+                <label for="email">Email Address *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email address"
+                  autocomplete="email"
+                  required
+                >
+              </div>
+
+              <div class="field full">
+                <label for="message">How Can We Help You? *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Tell us about the property or information you need..."
+                  required
+                ></textarea>
+              </div>
+
+            </div>
+
+            <button type="submit" class="submit-btn">SUBMIT ENQUIRY &rarr;</button>
+
+            <p class="form-note">
+              * Required fields. Please check your details before submitting.
+            </p>
+          </form>
+        </section>
+
+      </div>
+    </section>
+
+    <section class="bottom-cta">
+      <h2>Want to Experience a Property in Person?</h2>
+      <p>Arrange a visit and explore your next home at your own pace.</p>
+      <a href="/site-visit" class="cta-link">REQUEST A SITE VISIT &rarr;</a>
+    </section>
+  </main>
+
+  <footer>
+    <a href="/" class="footer-logo">Woodwest <span>Estates</span></a>
+    <p>&copy; <%= new Date().getFullYear() %> Woodwest Estates. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

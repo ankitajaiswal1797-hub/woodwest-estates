@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News &amp; Media | Woodwest Estates</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: Arial, sans-serif; color: #24352c; background: #f8f8f4; }
+        header { background: #173c2c; padding: 20px 7%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 18px; }
+        .logo { color: white; font-size: 25px; font-weight: bold; text-decoration: none; }
+        .logo span { color: #d5b36a; }
+        nav { display: flex; gap: 20px; flex-wrap: wrap; }
+        nav a { color: white; text-decoration: none; font-size: 14px; }
+        nav a:hover { color: #d5b36a; }
+        .hero { padding: 70px 7%; background: linear-gradient(90deg, #173c2c, #315b43); color: white; }
+        .hero p { color: #e0c27c; letter-spacing: 3px; text-transform: uppercase; }
+        .hero h1 { font-size: clamp(36px, 5vw, 54px); margin: 12px 0; }
+        .hero div { max-width: 650px; line-height: 1.8; color: #e5ece6; }
+        main { padding: 55px 7%; }
+        .heading { margin-bottom: 30px; }
+        .heading h2 { font-size: 30px; margin-bottom: 8px; }
+        .heading p { color: #68736c; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; }
+        article { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 22px #172e2010; }
+        article img { width: 100%; height: 210px; object-fit: cover; display: block; }
+        .content { padding: 23px; }
+        .tag { color: #9a7936; font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; }
+        h3 { font-size: 21px; line-height: 1.4; }
+        article p { color: #68736c; line-height: 1.8; }
+        .note { margin-top: 35px; padding: 25px; border-left: 4px solid #b99a56; background: #eee9dd; line-height: 1.8; }
+        .btn { display: inline-block; margin-top: 10px; padding: 12px 17px; background: #173c2c; color: white; text-decoration: none; border-radius: 3px; font-size: 13px; }
+        footer { background: #122c21; color: #e8eee9; padding: 28px 7%; text-align: center; font-size: 13px; }
+        @media(max-width:650px) { header { align-items: flex-start; flex-direction: column; } nav { gap: 12px; } }
+    </style>
+</head>
+<body>
+<header>
+    <a class="logo" href="/">Woodwest <span>Estates</span></a>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/projects">Properties</a>
+        <a href="/about-us">About Us</a>
+        <a href="/news">News &amp; Media</a>
+        <a href="/site-visit">Site Visit</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <p>Stories &amp; Updates</p>
+    <h1>News &amp; Media</h1>
+    <div>Discover company announcements, property updates, industry insights and stories shaping the future of real estate.</div>
+</section>
+
+<main>
+    <div class="heading">
+        <h2>Latest Updates</h2>
+        <p>Explore our news and editorial highlights.</p>
+    </div>
+
+    <div class="grid">
+        <article>
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Modern residential property">
+            <div class="content">
+                <span class="tag">Property Insights</span>
+                <h3>Choosing a Home That Fits Your Future</h3>
+                <p>Explore important factors such as location, lifestyle, connectivity and long-term needs when evaluating a property.</p>
+            </div>
+        </article>
+
+        <article>
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Contemporary home interior">
+            <div class="content">
+                <span class="tag">Lifestyle</span>
+                <h3>Thoughtful Design for Modern Living</h3>
+                <p>Discover how natural light, practical layouts and considered spaces can contribute to everyday comfort.</p>
+            </div>
+        </article>
+
+        <article>
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Contemporary buildings">
+            <div class="content">
+                <span class="tag">Real Estate</span>
+                <h3>Understanding the Property-Buying Journey</h3>
+                <p>Learn about comparing options, reviewing documentation and asking the right questions before making a decision.</p>
+            </div>
+        </article>
+    </div>
+
+    <div class="note">
+        <strong>Company announcements and press releases</strong><br>
+        Official Woodwest Estates announcements can be published here as they become available. The articles above are general editorial content, not confirmed company announcements.
+        <br><a class="btn" href="/contact">Contact Our Team</a>
+    </div>
+</main>
+
+<footer>© <%= new Date().getFullYear() %> Woodwest Estates. All rights reserved.</footer>
+</body>
+</html>
